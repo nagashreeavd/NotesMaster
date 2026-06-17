@@ -1,0 +1,90 @@
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .header-link {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-bottom: 50px;
+  }
+  
+  .input-container {
+    margin-bottom: 30px;
+  }
+  
+  .input-field {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-color: #9a7dd7;
+    border-radius: 8px;
+  }
+  
+  .transcribe-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #6056ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .transcribe-button:hover {
+    background-color: #8a83ed;
+  }
+  .loading-spinner {
+    display: inline-block;
+    margin-left: 5px;
+    vertical-align: middle;
+  }
+
+  .transcribe-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .transcription-container {
+    margin-top: 20px;
+  }
+  
+  .transcription-box {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+  
+  .transcription-text {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  
+  .copy-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #b6b7ba;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .copy-button:hover {
+    background-color: #218838;
+  }
+  
+  .copy-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+
+  .copied-text {
+    display: block;
+    color: #28a745;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  
